@@ -1,0 +1,27 @@
+HOW TO ADD YOUR OWN LOCAL SONGS
+
+1. Copy your MP3 files into this folder:
+   assets/audio/
+
+2. Open this file:
+   lib/main.dart
+
+3. Find the song list. Each song has this format:
+
+   Song('Title', 'Artist', 'Duration', 'Language', <String>['tag1', 'tag2'], 'assets/audio/file_name.mp3'),
+
+4. Replace the last value with your MP3 file path.
+
+Example:
+
+   Song('Naatu Naatu', 'Rahul Sipligunj', '3:35', 'Telugu', <String>['dance', 'party'], 'assets/audio/naatu_naatu.mp3'),
+
+5. Then run:
+
+   flutter clean
+   flutter pub get
+   flutter run
+
+NOTE:
+The included demo MP3 files are only short generated tones so the local player works immediately.
+Replace them with your own legal/owned audio files for real songs.
